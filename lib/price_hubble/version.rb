@@ -3,7 +3,7 @@
 # The gem version details.
 module PriceHubble
   # The version of the +price-hubble+ gem
-  VERSION = '3.7.0'
+  VERSION = '3.8.0'
 
   class << self
     # Returns the version of gem as a string.

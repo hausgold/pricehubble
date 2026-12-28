@@ -1,6 +1,10 @@
 ### next
 
-* Added Ruby 4.1 support (#40)
+* TODO: Replace this bullet point with an actual description of a change.
+
+### 3.8.0 (28 December 2026)
+
+* Added Ruby 4.1 support ([#40](https://github.com/hausgold/pricehubble/pull/40))
 
 ### 3.7.0 (26 December 2026)
 
